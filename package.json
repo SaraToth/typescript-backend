@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-async-handler": "^1.2.0",
+    "express-validator": "^7.2.1"
+  },
+  "name": "typescript-backend",
+  "version": "1.0.0",
+  "description": "A simple backend developed using Typescript with Node and Express",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaraToth/typescript-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SaraToth/typescript-backend/issues"
+  },
+  "homepage": "https://github.com/SaraToth/typescript-backend#readme"
+}
