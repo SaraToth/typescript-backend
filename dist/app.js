@@ -5,7 +5,7 @@ const app = express();
 const port = 3000;
 //cors
 app.use(express.json());
-app.use(express.urlencoded);
+app.use(express.urlencoded({ extended: true }));
 app.get("/", (req, res) => {
     res.send("Hello");
     console.log("Response sent");
